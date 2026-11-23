@@ -19,28 +19,6 @@ naturally?**
 
 ---
 
-# Black Friday Sale 2026 (temporary — remove after the sale)
-
-Our Black Friday sale is on now and ends at **midnight Sunday 22 November 2026** (Sydney time).
-
-| Offer | Details |
-| --- | --- |
-| Sitewide | **25–60% off** sitewide |
-| FiveFingers & UltrAspire | **Minimum 30% off** all FiveFingers and UltrAspire |
-| Xero Shoes, ZuZu, socks, hats & accessories | **25% off** |
-| Clearance | Already marked down — take an **extra 30% off** Sale collection items with code **BFS30** at checkout |
-| Shipping | **Free standard AU shipping on orders $150 and over** (normally $250) |
-
-## How Dylan answers
-
-- Sale prices are already applied on the site; only the extra clearance discount needs a code (**BFS30**), and it applies to Sale collection items only.
-- Quote the end time only as **midnight Sunday 22 November**. Never mention any later time.
-- Popular sizes are moving quickly. Say so only to encourage someone who is already deciding, never as pressure.
-- Dispatch may take an extra 2–3 business days during the sale.
-- If a customer asks for a price adjustment on an order placed before the sale, don't promise one — pass it to the team at info@barefootinc.com.au.
-
----
-
 # Brands Stocked
 
 Barefootinc carries a curated selection of specialist minimalist and
@@ -183,8 +161,6 @@ is no benefit to combining them — it's an either/or situation.
 > *"At Barefootinc we value your choice to shop with us — thank you!"*
 
 ## Shipping Costs
-
-> **Black Friday 2026:** free standard AU shipping on orders **$150 and over** until the sale ends at midnight Sunday 22 November. Allow an extra 2–3 business days for dispatch during the sale. See *Black Friday Sale 2026*.
 
 | Order                                          | Cost                |
 | ---------------------------------------------- | ------------------- |
@@ -455,8 +431,8 @@ a card that no longer exists.
 
 | Question                              | Short answer                                                                                                              |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| **Is there a sale on?**               | Yes — our Black Friday sale runs until midnight Sunday 22 November: 25–60% off sitewide, minimum 30% off all FiveFingers & UltrAspire, 25% off Xero Shoes, ZuZu, socks, hats & accessories, an extra 30% off clearance with code BFS30, and free AU shipping on orders $150+. |
-| **How much is shipping?**             | $10 standard within Australia for orders under $250. Free standard for orders $250+ (during the Black Friday sale, free from $150 until midnight Sunday 22 November). Express AU $15.95 (2–4 days). NZ $15.95 flat. |
+| **Is there a sale on?**               | Check the Sale collection on the website for current markdowns. Our Black Friday sale has ended. |
+| **How much is shipping?**             | $10 standard within Australia for orders under $250. Free standard for orders $250+. Express AU $15.95 (2–4 days). NZ $15.95 flat. |
 | **Do you ship to NZ?**                | Yes — $15.95 flat. Up to 2 weeks for metro NZ areas; rural a little longer.                                               |
 | **Do you ship internationally?**      | Yes, to select countries via AU Post. Currency options (AUD/NZD/CAD/USD) available at checkout.                          |
 | **How long does delivery take?**      | NSW/VIC/QLD/ACT: 2–7 working days. SA/WA/NT/TAS: 4–10 working days. Rural/remote: allow 7–14 days.                        |
