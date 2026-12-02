@@ -11,6 +11,10 @@ automatically_update_urls_on_dev = true
 [webhooks]
 api_version = "2026-04"
 
+[network_access]
+# Only outside server the Dylan chat widget talks to on the storefront (chat, history, auth status)
+allowed_sources = [ "https://dylan-chat-agent.onrender.com" ]
+
 [access_scopes]
 scopes = "read_orders,read_product_listings,read_products,read_returns,read_shipping"
 optional_scopes = [ ]
